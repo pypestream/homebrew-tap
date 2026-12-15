@@ -1,14 +1,14 @@
 class Localdev < Formula
   desc "Local development tool for Kubernetes environments"
   homepage "https://github.com/pypestream/homebrew-tap"
-  version "v1.1.12"
+  version "v1.1.13"
 
   if Hardware::CPU.arm?
-    url "https://fs.gcp.pype.tech/releases/download/v1.1.12/localdev-darwin-arm64"
-    sha256 "7a50fd8be4e9b9a3b8e6f1563d2729fae3c90213e71c0a5c930d54afe660a500"
+    url "https://fs.gcp.pype.tech/releases/download/v1.1.13/localdev-darwin-arm64"
+    sha256 "a6a7cf3261dd66fe032aa28a1a893a149913735ae5e2ba89dca291c5385a9514"
   else
-    url "https://fs.gcp.pype.tech/releases/download/v1.1.12/localdev-darwin-amd64"
-    sha256 "f0e2270754d57fd3903ff6767658a928fbc61974026a3555b0de4cc0e0b50008"
+    url "https://fs.gcp.pype.tech/releases/download/v1.1.13/localdev-darwin-amd64"
+    sha256 "e2e370e73306378b1fd74e35f98c1fc85ba631b353ff58352f69882f6fce7a24"
   end
 
   def pre_install
