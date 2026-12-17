@@ -8,7 +8,7 @@ brew tap pypestream/tap
 
 | Formula | Tool | Published by | Source of releases |
 |---|---|---|---|
-| [`localdev.rb`](localdev.rb) | `localdev` — local Kubernetes development | Jenkins, on each `localdev` release | `fs.gcp.pype.tech` (**VPN required**) |
+| [`localdev.rb`](localdev.rb) | `localdev` — local Kubernetes development | Jenkins, on each `localdev` release | `fs.internal.admin.pype.tech` (**VPN required**) |
 | [`maestro.rb`](maestro.rb) | `maestro` — compiler for the Pypestream Maestro DSL | [`pypestream/maestro-compiler`](https://github.com/pypestream/maestro-compiler) release workflow, on each version tag | `maestro-cli.main.pypestream.dev` (public) |
 
 Both formulae live side by side in this one tap. They are updated by separate
@@ -17,7 +17,7 @@ never touches the other.
 
 ## localdev
 
-Requires VPN — the formula checks `fs.gcp.pype.tech` before installing and
+Requires VPN — the formula checks `fs.internal.admin.pype.tech` before installing and
 aborts with a clear message if the internal network is unreachable.
 
 ```sh
